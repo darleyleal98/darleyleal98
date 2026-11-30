@@ -5,7 +5,6 @@
 Kotlin · Jetpack Compose · Flutter · React Native
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darleyleal)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/darleyleal98)
 
 ---
 
@@ -37,7 +36,6 @@ val darley = SoftwareEngineer(
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
@@ -54,8 +52,6 @@ OCR com **ML Kit** + CameraX para ler boletos, recibos e notas fiscais
 
 📄 [Documentação do projeto](https://github.com/darleyleal98/finance-buddy-app/blob/main/app/src/main/java/com/darleyleal/financebuddy/documentation/FinanceBuddy%20Documentation%20Version%201.pdf)
 
-> Os apps que mantenho em produção (agronegócio) são proprietários e não estão neste GitHub.
-
 ---
 
 ### GitHub Stats
@@ -70,7 +66,4 @@ OCR com **ML Kit** + CameraX para ler boletos, recibos e notas fiscais
 
 `Python` `NumPy` `Pandas` `Matplotlib` `Seaborn` `scikit-learn` `Machine Learning`
 
----
-
-⭐ Se curtir algum projeto, deixa uma star. Valeu!
 
