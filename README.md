@@ -62,10 +62,12 @@ OCR com **ML Kit** + CameraX para ler boletos, recibos e notas fiscais
 
 ---
 
+<img src="https://github.com/darleyleal98/gift/raw/Prod/terminal.gif?raw=true" alt="Star Wars" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
+
 ### Em aprendizado agora
 
 `Python` `NumPy` `Pandas` `Matplotlib` `Seaborn` `scikit-learn` `Machine Learning`
 
-<img src="https://github.com/darleyleal98/gift/raw/Prod/terminal.gif?raw=true" alt="Star Wars" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
+
 
 
