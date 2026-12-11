@@ -66,10 +66,4 @@ OCR com **ML Kit** + CameraX para ler boletos, recibos e notas fiscais
 
 `Python` `NumPy` `Pandas` `Matplotlib` `Seaborn` `scikit-learn` `Machine Learning`
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/darleyleal98/gift/Prod/terminal.gif"
-    alt="Star Wars Terminal"
-    width="100%"
-  />
-</p>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/Cwbmachado/gift/blob/Prod/terminal.gif?raw=true" data-target="animated-image.originalLink"><img src="https://github.com/Cwbmachado/gift/raw/Prod/terminal.gif?raw=true" alt="Star Wars" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage"></a>
